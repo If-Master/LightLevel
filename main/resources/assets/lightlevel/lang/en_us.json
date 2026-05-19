@@ -1,0 +1,36 @@
+{
+  "category.lightlevel": "Light Level Visualizer",
+
+  "key.lightlevel.toggle":     "Toggle Light Overlay",
+  "key.lightlevel.cyclemode":  "Cycle Visualization Mode",
+
+  "lightlevel.config.title":          "Light Level Visualizer - Config",
+  "lightlevel.config.enabled":        "Enabled",
+  "lightlevel.config.viz_mode":       "Overlay Mode",
+  "lightlevel.config.light_type":     "Light Type",
+  "lightlevel.config.threshold":      "Danger Threshold",
+  "lightlevel.config.show_safe":      "Show Safe (Green)",
+  "lightlevel.config.scan_radius":    "Scan Radius",
+  "lightlevel.config.thread_count":   "Worker Threads",
+  "lightlevel.config.scan_quality":   "Scan Quality",
+  "lightlevel.config.torch_opt":      "Torch Optimizer",
+  "lightlevel.config.done":           "Done",
+  "lightlevel.config.reset":          "Reset Defaults",
+
+  "lightlevel.mode.carpet":  "Carpet",
+  "lightlevel.mode.cross":   "Cross",
+  "lightlevel.mode.number":  "Numbers",
+
+  "lightlevel.lighttype.block": "Block Light",
+  "lightlevel.lighttype.sky":   "Sky Light",
+  "lightlevel.lighttype.both":  "Both",
+
+  "lightlevel.quality.low":    "Low",
+  "lightlevel.quality.medium": "Medium",
+  "lightlevel.quality.high":   "High",
+
+  "lightlevel.hud.enabled":  "Light Overlay: ON",
+  "lightlevel.hud.disabled": "Light Overlay: OFF",
+  "key.lightlevel.config": "Open Light Config"
+
+}

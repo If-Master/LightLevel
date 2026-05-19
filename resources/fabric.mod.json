@@ -1,0 +1,28 @@
+{
+  "schemaVersion": 1,
+  "id": "lightlevel",
+  "version": "${version}",
+  "name": "LightLevel",
+  "description": " ",
+  "authors": [],
+  "contact": {},
+  "license": "All-Rights-Reserved",
+  "icon": "assets/lightlevel/icon.png",
+  "environment": "client",
+  "entrypoints": {
+    "main": [
+      "me.IMMLL.lightlevel.LightLevelMod"
+    ],
+    "client": [
+      "me.IMMLL.lightlevel.LightlevelClient"
+    ]
+  },
+  "mixins": [
+    "lightlevel.mixins.json"
+  ],
+  "depends": {
+    "fabricloader": ">=${loader_version}",
+    "fabric-api": "*",
+    "minecraft": "${minecraft_version}"
+  }
+}
